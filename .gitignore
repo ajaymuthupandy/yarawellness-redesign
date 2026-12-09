@@ -9,3 +9,6 @@ assets-src/
 .env*
 .vercel
 *.tsbuildinfo
+
+.vercel
+.env*
