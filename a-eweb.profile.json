@@ -1,0 +1,73 @@
+{
+  "$comment": "A-Eweb project profile. Copy to the project root as a-eweb.profile.json and fill it in. Values override the skill defaults for this site only. Keys starting with $ are notes.",
+  "site": "yarawellness",
+  "originalUrl": "https://yarawellness.com",
+  "originalDomain": "yarawellness.com",
+  "siteType": "single-page",
+  "$siteType": "single-page | multi-page",
+  "industry": "ayurveda wellness retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "$homePageLocked": "true when the user said 'do not touch the home page'",
+  "fonts": {
+    "logoFont": "Marcellus",
+    "allowed": [
+      "Marcellus"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#b8965a",
+      "#1d1a16"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "$behaviour": "non-sticky | sticky | reveal-on-scroll-up",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "$sectionsFitOneScreen": "single-page (only on single-page sites) | true | false",
+    "exemptSelectors": [],
+    "$exemptSelectors": "CSS selectors of sections allowed to be taller than one screen, e.g. long blog posts"
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "$scrollAnimations": "none | subtle | rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "Luxury Editorial",
+    "supporting": [
+      "Parallax Layering",
+      "3D / Spatial UI"
+    ],
+    "layout": [
+      "Split-Screen Layout",
+      "Card-Based UI"
+    ],
+    "interaction": [
+      "Scroll-Triggered Animation Design",
+      "3D tilt",
+      "3D ring gallery"
+    ]
+  },
+  "notes": []
+}
